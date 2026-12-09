@@ -36,10 +36,14 @@ jobs:
         run: echo "SOURCE_DATE_EPOCH=$(git -C ArchTitan-OS log -1 --format=%ct)" >> "$GITHUB_ENV"
 
       - name: Import signing key
-        if: env.GPG_PRIVATE_KEY != ''
         env:
           GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
-        run: printf '%s' "$GPG_PRIVATE_KEY" | gpg --batch --import
+        run: |
+          if [[ -n "${GPG_PRIVATE_KEY:-}" ]]; then
+            printf '%s\n' "$GPG_PRIVATE_KEY" | gpg --batch --import
+          else
+            echo "No GPG_PRIVATE_KEY secret configured; building unsigned repository."
+          fi
 
       - name: Build packages and index
         env:
@@ -48,6 +52,9 @@ jobs:
           args=(--source-root ArchTitan-OS/airootfs --arch x86_64 --repo dist/repo)
           [[ -n "${GPG_KEY_ID:-}" ]] && args+=(--sign-key "$GPG_KEY_ID" --sign-packages)
           ./packaging/build-packages.sh "${args[@]}"
+          if [[ -n "${GPG_KEY_ID:-}" ]]; then
+            gpg --batch --export "$GPG_KEY_ID" > dist/repo/archtitan.gpg
+          fi
 
       - name: Static-host metadata
         run: |
