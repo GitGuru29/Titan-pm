@@ -1,0 +1,18 @@
+{
+  "name": "archtitan-wallpapers-core",
+  "version": "1.0.0",
+  "release": 1,
+  "arch": "x86_64",
+  "description": "ArchTitan OS core desktop wallpapers (default theme-matched collection)",
+  "url": "https://github.com/GitGuru29/ArchTitan-OS",
+  "license": ["Apache-2.0"],
+  "depends": [],
+  "provides": ["archtitan-wallpapers-core"],
+  "conflicts": [],
+  "replaces": [],
+  "backup": [],
+  "setuid": [],
+  "files": [
+    "usr/share/backgrounds/archtitan"
+  ]
+}

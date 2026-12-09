@@ -6,6 +6,7 @@ here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 root="$(cd "$here/.." && pwd)"
 
 SOURCE_ROOT=""
+EXTRA_ROOT=""
 OUT="$root/dist/packages"
 REPO="$root/dist/repo"
 ARCH="x86_64"
@@ -18,6 +19,7 @@ usage() {
 Usage: $0 --source-root PATH [options]
 
   --source-root PATH   root containing the installed ArchTitan tree
+  --extra-root PATH    optional root for add-on packs (e.g. wallpaper-packs/<pack>)
   --out PATH           package output directory (default: dist/packages)
   --repo PATH          repository output directory (default: dist/repo)
   --arch ARCH          package architecture (default: x86_64)
@@ -30,6 +32,7 @@ EOF
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --source-root) SOURCE_ROOT="$2"; shift 2 ;;
+    --extra-root) EXTRA_ROOT="$2"; shift 2 ;;
     --out) OUT="$2"; shift 2 ;;
     --repo) REPO="$2"; shift 2 ;;
     --arch) ARCH="$2"; shift 2 ;;
@@ -52,6 +55,7 @@ ORDER=(
   titan-ui
   titan-shell
   archtitan-themes
+  archtitan-wallpapers-core
   archtitan-tools
   archtitan-guard
   titan-hwm
@@ -113,6 +117,29 @@ LAUNCHER
     --arch "$ARCH"
   [[ -n "$tmp_stage" ]] && rm -rf "$tmp_stage"
 done
+
+# Build any optional add-on wallpaper pack manifests (e.g. archtitan-wallpapers-<pack>.json)
+# sourced from --extra-root/<pack>/ (or --extra-root directly) without bloating airootfs/ISO.
+if [[ -n "$EXTRA_ROOT" && -d "$EXTRA_ROOT" ]]; then
+  for manifest in "$here"/manifests/archtitan-wallpapers-*.json; do
+    [[ -f "$manifest" ]] || continue
+    name="$(basename "$manifest" .json)"
+    [[ "$name" == "archtitan-wallpapers-core" ]] && continue
+    pack="${name#archtitan-wallpapers-}"
+    pack_src="$EXTRA_ROOT"
+    [[ -d "$EXTRA_ROOT/$pack" ]] && pack_src="$EXTRA_ROOT/$pack"
+    if [[ ! -d "$pack_src/usr/share/backgrounds/archtitan" ]]; then
+      echo "skip: add-on wallpaper pack $name (no usr/share/backgrounds/archtitan under $pack_src)"
+      continue
+    fi
+    echo "==> building $name (from $pack_src)"
+    python3 "$here/build-package.py" \
+      --manifest "$manifest" \
+      --source-root "$pack_src" \
+      --out "$OUT" \
+      --arch "$ARCH"
+  done
+fi
 
 if [[ "$BUILD_REPO" == "1" ]]; then
   mkdir -p "$REPO"
