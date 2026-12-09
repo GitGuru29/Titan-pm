@@ -1,5 +1,6 @@
 #pragma once
 
+#include <filesystem>
 #include <optional>
 #include <set>
 #include <string>
@@ -60,3 +61,4 @@ TransactionPlan resolve_rollback(
     const std::optional<std::string>& target_version = std::nullopt);
 
 }  // namespace titanpkg
+
