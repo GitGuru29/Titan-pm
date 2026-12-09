@@ -17,8 +17,10 @@
   "setuid": [],
   "files": [
     "usr/local/bin/tpac",
+    "usr/local/bin/tpac-tui",
     "usr/local/bin/titanpkg",
     "usr/local/lib/titanpkg/titanpkg/**",
+    "usr/share/applications/titanpkg-tui.desktop",
     "etc/titanpkg/titanpkg.json",
     "etc/titanpkg/repos.d/archtitan.json"
   ]
