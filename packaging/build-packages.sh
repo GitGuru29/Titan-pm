@@ -65,6 +65,10 @@ ORDER=(
   titan-hotzones
   titan-menu
   titan-settings
+  titan-ai
+  titan-focus
+  titan-tour
+  titan-adaptive-wallpaper
   titanfetch
   titanpkg
 )

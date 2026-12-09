@@ -1,0 +1,19 @@
+{
+  "name": "titan-adaptive-wallpaper",
+  "version": "1.0.0",
+  "release": 1,
+  "arch": "x86_64",
+  "description": "ArchTitan dynamic wallpaper color-extraction and theme sync daemon",
+  "url": "https://github.com/GitGuru29/ArchTitan-OS/tree/main/subsystems/titan-adaptive-wallpaper",
+  "license": ["Apache-2.0"],
+  "depends": ["archtitan-themes"],
+  "provides": ["titan-adaptive-wallpaper"],
+  "conflicts": [],
+  "replaces": [],
+  "backup": [],
+  "setuid": [],
+  "files": [
+    "usr/local/bin/titan-adaptive-wallpaper",
+    "etc/systemd/user/titan-adaptive-wallpaper.service"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "titan-focus",
+  "version": "1.0.0",
+  "release": 1,
+  "arch": "x86_64",
+  "description": "ArchTitan deep-work focus mode and distraction blocker",
+  "url": "https://github.com/GitGuru29/ArchTitan-OS/tree/main/subsystems/titan-focus",
+  "license": ["Apache-2.0"],
+  "depends": [],
+  "provides": ["titan-focus"],
+  "conflicts": [],
+  "replaces": [],
+  "backup": [],
+  "setuid": [],
+  "files": [
+    "usr/local/bin/titan-focus",
+    "usr/share/applications/titan-focus.desktop",
+    "etc/skel/.config/titan-focus/**"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "titan-ai",
+  "version": "1.0.0",
+  "release": 1,
+  "arch": "x86_64",
+  "description": "ArchTitan local AI terminal assistant and Kitty integration",
+  "url": "https://github.com/GitGuru29/ArchTitan-OS/tree/main/subsystems/titan-ai",
+  "license": ["Apache-2.0"],
+  "depends": [],
+  "provides": ["titan-ai"],
+  "conflicts": [],
+  "replaces": [],
+  "backup": [],
+  "setuid": [],
+  "files": [
+    "usr/local/bin/titan-ai",
+    "usr/local/bin/titan-ai-kitty",
+    "etc/skel/.config/archtitan/titan-ai.example.json",
+    "etc/skel/.config/fish/completions/titan-ai.fish",
+    "etc/skel/.config/kitty/conf.d/titan-ai.conf"
+  ]
+}

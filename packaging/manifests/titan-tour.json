@@ -1,0 +1,19 @@
+{
+  "name": "titan-tour",
+  "version": "1.0.0",
+  "release": 1,
+  "arch": "x86_64",
+  "description": "ArchTitan OS interactive Rise onboarding tour",
+  "url": "https://github.com/GitGuru29/ArchTitan-OS/tree/main/subsystems/titan-tour",
+  "license": ["Apache-2.0"],
+  "depends": ["titan-ui"],
+  "provides": ["titan-tour", "archtitan-tour"],
+  "conflicts": [],
+  "replaces": [],
+  "backup": [],
+  "setuid": [],
+  "files": [
+    "usr/local/bin/titan-tour",
+    "usr/share/applications/archtitan-tour.desktop"
+  ]
+}
