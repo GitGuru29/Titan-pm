@@ -1,13 +1,13 @@
 {
   "name": "titanpkg",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "release": 1,
   "arch": "x86_64",
-  "description": "Standalone package manager for ArchTitan OS subsystems",
+  "description": "Native C++20 package manager and interactive TUI for ArchTitan OS",
   "url": "https://github.com/GitGuru29/Titan-pm",
   "license": ["Apache-2.0"],
   "depends": [],
-  "provides": ["titanpkg", "tpac"],
+  "provides": ["titanpkg", "tpac", "tpac-tui"],
   "conflicts": [],
   "replaces": [],
   "backup": [
@@ -19,10 +19,8 @@
     "usr/local/bin/tpac",
     "usr/local/bin/tpac-tui",
     "usr/local/bin/titanpkg",
-    "usr/local/lib/titanpkg/titanpkg/**",
     "usr/share/applications/titanpkg-tui.desktop",
     "etc/titanpkg/titanpkg.json",
     "etc/titanpkg/repos.d/archtitan.json"
   ]
 }
-
