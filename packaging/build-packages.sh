@@ -50,6 +50,7 @@ fi
 # Dependency order: shared design system and themes first.
 ORDER=(
   titan-ui
+  titan-shell
   archtitan-themes
   archtitan-tools
   archtitan-guard
@@ -65,7 +66,6 @@ ORDER=(
   titan-menu
   titan-settings
   titanfetch
-  titan-browser
   titanpkg
 )
 
@@ -73,6 +73,10 @@ mkdir -p "$OUT"
 for name in "${ORDER[@]}"; do
   manifest="$here/manifests/$name.json"
   [[ -f "$manifest" ]] || { echo "skip: no manifest for $name"; continue; }
+  if [[ "$name" == "titan-hwm" && ! -f "$SOURCE_ROOT/usr/local/bin/titan-hwm-daemon" ]]; then
+    echo "skip: titan-hwm binaries not present in $SOURCE_ROOT (private THM submodule not staged)"
+    continue
+  fi
   echo "==> building $name"
   pkg_src="$SOURCE_ROOT"
   tmp_stage=""

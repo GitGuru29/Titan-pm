@@ -1,0 +1,18 @@
+{
+  "name": "titan-shell",
+  "version": "1.0.0",
+  "release": 1,
+  "arch": "x86_64",
+  "description": "ArchTitan unified Qt6/LayerShell desktop daemon (Quick Settings, Sysmon, Spotlight, Menu, Workspace HUD)",
+  "url": "https://github.com/GitGuru29/ArchTitan-OS/tree/main/subsystems/titan-shell",
+  "license": ["Apache-2.0"],
+  "depends": ["titan-ui"],
+  "provides": ["titan-shell"],
+  "conflicts": [],
+  "replaces": [],
+  "backup": [],
+  "setuid": [],
+  "files": [
+    "usr/local/bin/titan-shell"
+  ]
+}

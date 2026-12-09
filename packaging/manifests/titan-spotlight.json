@@ -6,7 +6,7 @@
   "description": "Native Spotlight-style launcher, calculator and clipboard picker",
   "url": "https://github.com/GitGuru29/ArchTitan-OS/tree/main/subsystems/titan-spotlight",
   "license": ["Apache-2.0"],
-  "depends": ["titan-ui"],
+  "depends": ["titan-ui", "titan-shell"],
   "provides": ["titan-spotlight", "rofi"],
   "conflicts": [],
   "replaces": [],

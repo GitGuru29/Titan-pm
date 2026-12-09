@@ -21,6 +21,7 @@
     "usr/local/bin/titan-bar-daemon",
     "usr/local/bin/titan-bar-media",
     "usr/local/bin/titan-bar-next",
-    "usr/local/bin/titan-bar-prev"
+    "usr/local/bin/titan-bar-prev",
+    "usr/local/bin/titan-bugreport"
   ]
 }

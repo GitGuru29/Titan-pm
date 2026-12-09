@@ -6,7 +6,7 @@
   "description": "Slide-out quick settings and notification drawer",
   "url": "https://github.com/GitGuru29/ArchTitan-OS/tree/main/subsystems/titan-quicksettings",
   "license": ["Apache-2.0"],
-  "depends": ["titan-ui"],
+  "depends": ["titan-ui", "titan-shell"],
   "provides": ["titan-quicksettings"],
   "conflicts": [],
   "replaces": [],

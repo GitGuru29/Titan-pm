@@ -6,7 +6,7 @@
   "description": "Wayland LayerShell system telemetry HUD",
   "url": "https://github.com/GitGuru29/ArchTitan-OS/tree/main/subsystems/titan-sysmon",
   "license": ["Apache-2.0"],
-  "depends": ["titan-ui"],
+  "depends": ["titan-ui", "titan-shell"],
   "provides": ["titan-sysmon"],
   "conflicts": [],
   "replaces": [],

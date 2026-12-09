@@ -10,11 +10,16 @@
   "provides": ["titan-sandbox"],
   "conflicts": [],
   "replaces": [],
-  "backup": [],
+  "backup": [
+    "etc/titan-sandbox/aur-quarantine.list"
+  ],
   "setuid": ["usr/local/bin/titan-sandboxd"],
   "files": [
     "usr/local/bin/titan-sandboxd",
     "usr/local/bin/titan-exec-hook",
+    "usr/local/bin/titan-aur-build",
+    "usr/local/bin/titan-aur-scan",
+    "etc/titan-sandbox/**",
     "etc/systemd/system/titan-sandboxd.service"
   ],
   "install": "packaging/scripts/titan-sandbox.install"
