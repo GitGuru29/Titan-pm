@@ -1,11 +1,11 @@
-#include "titanpkg/models.hpp"
+#include "../include/titanpkg/models.hpp"
 
 #include <algorithm>
 #include <cctype>
 #include <regex>
 
-#include "titanpkg/util.hpp"
-#include "titanpkg/vercmp.hpp"
+#include "../include/titanpkg/util.hpp"
+#include "../include/titanpkg/vercmp.hpp"
 
 namespace titanpkg {
 

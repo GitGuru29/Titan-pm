@@ -4,6 +4,7 @@ __pycache__/
 .eggs/
 build/
 cpp/build/
+compile_commands.json
 dist/
 .venv/
 venv/

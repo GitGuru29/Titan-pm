@@ -1,10 +1,10 @@
-#include "titanpkg/config.hpp"
+#include "../include/titanpkg/config.hpp"
 
 #include <algorithm>
 #include <filesystem>
 
-#include "titanpkg/models.hpp"
-#include "titanpkg/util.hpp"
+#include "../include/titanpkg/models.hpp"
+#include "../include/titanpkg/util.hpp"
 
 namespace fs = std::filesystem;
 

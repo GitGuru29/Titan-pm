@@ -1,4 +1,4 @@
-#include "titanpkg/vercmp.hpp"
+#include "../include/titanpkg/vercmp.hpp"
 
 #include <cctype>
 #include <vector>

@@ -1,4 +1,4 @@
-#include "titanpkg/tui.hpp"
+#include "../include/titanpkg/tui.hpp"
 
 #include <algorithm>
 #include <clocale>
@@ -14,11 +14,11 @@
 
 #include <ncurses.h>
 
-#include "titanpkg/db.hpp"
-#include "titanpkg/repo.hpp"
-#include "titanpkg/transaction.hpp"
-#include "titanpkg/util.hpp"
-#include "titanpkg/vercmp.hpp"
+#include "../include/titanpkg/db.hpp"
+#include "../include/titanpkg/repo.hpp"
+#include "../include/titanpkg/transaction.hpp"
+#include "../include/titanpkg/util.hpp"
+#include "../include/titanpkg/vercmp.hpp"
 
 namespace fs = std::filesystem;
 

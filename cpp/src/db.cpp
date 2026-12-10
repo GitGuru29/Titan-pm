@@ -1,8 +1,8 @@
-#include "titanpkg/db.hpp"
+#include "../include/titanpkg/db.hpp"
 
 #include <filesystem>
 
-#include "titanpkg/util.hpp"
+#include "../include/titanpkg/util.hpp"
 
 namespace fs = std::filesystem;
 

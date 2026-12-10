@@ -6,10 +6,10 @@
 #include <string>
 #include <vector>
 
-#include "titanpkg/config.hpp"
-#include "titanpkg/db.hpp"
-#include "titanpkg/models.hpp"
-#include "titanpkg/repo.hpp"
+#include "config.hpp"
+#include "db.hpp"
+#include "models.hpp"
+#include "repo.hpp"
 
 namespace titanpkg {
 

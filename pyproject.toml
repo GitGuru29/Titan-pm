@@ -60,3 +60,8 @@ select = ["E", "F", "I", "UP", "B", "SIM"]
 python_version = "3.9"
 strict = true
 packages = ["titanpkg"]
+
+[tool.pyright]
+extraPaths = ["src"]
+pythonVersion = "3.12"
+typeCheckingMode = "basic"

@@ -1,12 +1,12 @@
-#include "titanpkg/resolver.hpp"
+#include "../include/titanpkg/resolver.hpp"
 
 #include <algorithm>
 #include <functional>
 #include <map>
 #include <set>
 
-#include "titanpkg/util.hpp"
-#include "titanpkg/vercmp.hpp"
+#include "../include/titanpkg/util.hpp"
+#include "../include/titanpkg/vercmp.hpp"
 
 namespace titanpkg {
 

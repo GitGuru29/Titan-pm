@@ -1,4 +1,4 @@
-#include "titanpkg/transaction.hpp"
+#include "../include/titanpkg/transaction.hpp"
 
 #include <algorithm>
 #include <cerrno>
@@ -14,7 +14,7 @@
 #include <archive.h>
 #include <archive_entry.h>
 
-#include "titanpkg/util.hpp"
+#include "../include/titanpkg/util.hpp"
 
 namespace fs = std::filesystem;
 

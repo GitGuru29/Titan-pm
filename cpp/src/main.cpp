@@ -8,15 +8,15 @@
 
 #include <nlohmann/json.hpp>
 
-#include "titanpkg/config.hpp"
-#include "titanpkg/db.hpp"
-#include "titanpkg/models.hpp"
-#include "titanpkg/repo.hpp"
-#include "titanpkg/resolver.hpp"
-#include "titanpkg/transaction.hpp"
-#include "titanpkg/tui.hpp"
-#include "titanpkg/util.hpp"
-#include "titanpkg/vercmp.hpp"
+#include "../include/titanpkg/config.hpp"
+#include "../include/titanpkg/db.hpp"
+#include "../include/titanpkg/models.hpp"
+#include "../include/titanpkg/repo.hpp"
+#include "../include/titanpkg/resolver.hpp"
+#include "../include/titanpkg/transaction.hpp"
+#include "../include/titanpkg/tui.hpp"
+#include "../include/titanpkg/util.hpp"
+#include "../include/titanpkg/vercmp.hpp"
 
 namespace fs = std::filesystem;
 using namespace titanpkg;

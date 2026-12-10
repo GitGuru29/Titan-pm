@@ -1,4 +1,4 @@
-#include "titanpkg/repo.hpp"
+#include "../include/titanpkg/repo.hpp"
 
 #include <algorithm>
 #include <cstdio>
@@ -8,8 +8,8 @@
 
 #include <curl/curl.h>
 
-#include "titanpkg/util.hpp"
-#include "titanpkg/vercmp.hpp"
+#include "../include/titanpkg/util.hpp"
+#include "../include/titanpkg/vercmp.hpp"
 
 namespace fs = std::filesystem;
 

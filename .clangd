@@ -1,0 +1,4 @@
+CompileFlags:
+  CompilationDatabase: cpp/build
+  Add:
+    - -std=c++20

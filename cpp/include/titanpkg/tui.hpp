@@ -4,7 +4,7 @@
 #include <string>
 #include <vector>
 
-#include "titanpkg/config.hpp"
+#include "config.hpp"
 
 namespace titanpkg {
 
